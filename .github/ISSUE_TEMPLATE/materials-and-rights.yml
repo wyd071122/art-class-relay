@@ -1,0 +1,37 @@
+name: 一种材料或一项来源
+description: 补一个零设备替代做法，或提供图像、曲谱、录音的原始出处。
+title: "[材料或来源] "
+body:
+  - type: markdown
+    attributes:
+      value: "【我的假设】选一个方向即可。用成人自制示例说明用途，校内实物和儿童信息留校。来源未核清时贴原始页面并写明待核处。"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 这次补哪项
+      options: [材料替代, 素材来源]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: 用于哪一课、哪个动作
+      placeholder: 例如 04，给两下轻拍留一行纸谱。
+    validations:
+      required: true
+  - type: textarea
+    id: recipe_or_source
+    attributes:
+      label: 给接手者的做法或原始来源
+      description: 材料写每对用量和两三步做法。来源写作者、作品及具体图像或录音文件，并贴能核查它的原始页面。
+      placeholder: 例如每对两条旧报纸。每条折四格，左上折角，发声格下沿撕口。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 做过什么核对，哪里还待试或待核
+      description: 材料写谁能照着还原。来源分别写作品与具体复制件或录音的权属标识和依据。待核也可提交线索。
+      placeholder: 例如另一位成人把折角朝左，依次读出了第 1、3 拍。
+    validations:
+      required: true

@@ -1,6 +1,6 @@
 # 仓库文件树
 
-【有依据】①本批已经交付。②和③标出后续批次及其具体用途。第一批开放可读的内容与许可，其余文件随对应批次交付。
+【有依据】①第一批、②第二批已经交付，③为第三批的交付计划。课堂用打印件和对应的可编辑文档放在同一目录。
 
 ```text
 art-class-relay/
@@ -19,7 +19,9 @@ art-class-relay/
 │   ├── 01-find-shapes.md                          ③ 美术 L1《十分钟找形状》。
 │   ├── 02-thirty-seconds.md                       ③ 音乐 L1《三十秒里有什么声音》。
 │   ├── 03-one-line.md                             ② 美术 L2《一根线走到底》。
+│   ├── 03-one-line-first-page.pdf                 ② 等长纸条的摆法与六段口令，黑白 A4 一页。
 │   ├── 04-two-beats.md                            ② 音乐 L2《快和慢，一样的两下》。
+│   ├── 04-two-beats-first-page.pdf                ② 两行可拍的谱与六段口令，黑白 A4 一页。
 │   ├── 05-colour-speaks.md                        ③ 美术 L3《颜色会说话》。
 │   ├── 06-high-low.md                             ③ 音乐 L3《高低是怎么排的》。
 │   ├── 07-draw-what-you-hear.md                   ③ 通感《听见的画》。
@@ -30,6 +32,7 @@ art-class-relay/
 │   └── 12-sound-what-you-see.md                   ③ 通感《看见的声音》。
 ├── handover/
 │   ├── card.md                                    ② A5 一页五分钟交接卡。
+│   ├── card-a5.pdf                                ② 留有手写空间的空白交接卡，黑白 A5 一页。
 │   └── archive.md                                 ② 纸质档案袋，含双通道分栏与无设备声音留样法。
 ├── assessment/
 │   └── observe.md                                 ② 当堂动作、原话和手势的观察句式。

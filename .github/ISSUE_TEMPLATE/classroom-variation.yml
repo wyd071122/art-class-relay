@@ -1,0 +1,36 @@
+name: 一处课堂改法
+description: 为某个时间段补一项改动，写出同伴可观察的回应。
+title: "[课堂] "
+body:
+  - type: markdown
+    attributes:
+      value: "【我的假设】请写成人重述的做法和动作，不附儿童作品、真实原话、班级或个人信息。"
+  - type: input
+    id: lesson
+    attributes:
+      label: 课号、台阶与时间段
+      placeholder: 例如 04，听觉 L2.1，第 5 到 10 分钟。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 原来怎么做，你只改了哪一项
+      placeholder: 例如总先短后长。这次把两回次序对调，两回都同样轻拍两下。
+    validations:
+      required: true
+  - type: dropdown
+    id: trial
+    attributes:
+      label: 改法在哪里试过
+      options: [待试, 成人独自试演, 两位成人对试, 课堂试过（成人改写）]
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 在什么提示下看到什么动作，或还想复核什么
+      description: 未试可写下希望接手人观察的动作。
+      placeholder: 例如听者没看谱，两回换序后都把较长的间隔拍回来了。
+    validations:
+      required: true

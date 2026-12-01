@@ -1,0 +1,43 @@
+name: 接课在哪一步断了
+description: 把上一位留下的模糊说法，改成一件能找到的东西和下一句。
+title: "[接课] "
+body:
+  - type: markdown
+    attributes:
+      value: "【我的假设】写一个成人能重做的小例子即可。真实班级卡、儿童作品、录音、原话和可识别信息留校。"
+  - type: dropdown
+    id: channel
+    attributes:
+      label: 下位接哪个通道
+      options: [视觉, 听觉, 通感]
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: 哪句话或哪件留样让你接不下去
+      description: 写课号或台阶和断在了哪个动作。请用成人自己的话改写。
+      placeholder: 例如 03，下位只知道做过线条，摊开两条纸不知道哪一头是起点。
+    validations:
+      required: true
+  - type: textarea
+    id: restart
+    attributes:
+      label: 改后拿什么，第一句问什么
+      placeholder: 例如两条的一头都捏平。问“扁头对齐，从哪里开始分开？”
+    validations:
+      required: true
+  - type: dropdown
+    id: trial
+    attributes:
+      label: 这句话怎么试过
+      options: [待试, 成人独自试演, 另一位成人照句重做, 课堂试过（成人改写）]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 接手者做了什么，或还要复核哪一步
+      placeholder: 例如换手后先对齐了扁头，仍要提醒从头慢走。
+    validations:
+      required: true
