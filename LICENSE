@@ -6,6 +6,8 @@
 
 作者贡献的可执行代码和生成脚本采用 MIT License。外部第三方的图画、曲谱、录音与教材按各自权属及来源使用。学生作品的权利由原权利人保有，校内保存的原件和班级记录没有在本仓库发布。公有领域作品依其公有领域状态复用。
 
+音画逐件权属、出处及片段改动列于 slides/sources.md。其中 slides/audio/05.mp3 为本项目按古谱新制的数字拨弦音轨，贡献者将该音轨以 CC0 1.0 奉献给公有领域（https://creativecommons.org/publicdomain/zero/1.0/）。
+
 Content license: https://creativecommons.org/licenses/by-sa/4.0/
 Code license: https://opensource.org/license/mit
 
